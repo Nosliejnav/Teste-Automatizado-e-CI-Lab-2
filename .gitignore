@@ -1,0 +1,23 @@
+# Ambientes virtuais
+venv/
+env/
+.venv/
+
+# Arquivos compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de ambiente e segredos (Higiene de Segurança)
+.env
+*.env
+*.secrets
+*.pem
+*.key
+
+# Arquivos temporários do Colab, Jupyter e IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
