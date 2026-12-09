@@ -19,8 +19,7 @@ def test_health_check_aluno_id(client):
     data = response.get_json()
     assert data["status"] == "healthy"
     # Validação da regra de autenticidade (aluno-7453)
-    assert data["aluno\_id"] == "aluno-0000" # Força o erro de teste
-    # assert data["aluno_id"] == "aluno-7453"
+    assert data["aluno_id"] == "aluno-7453"
     assert response.headers.get("X-Aluno-ID") == "aluno-7453"
 
 
